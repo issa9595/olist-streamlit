@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+.python-version
+.DS_Store
+# CSV bruts Kaggle (126 Mo) : seules les tables préparées data/*.parquet sont versionnées
+data/raw/
