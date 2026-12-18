@@ -2,7 +2,7 @@
 
 Projet final du cours **Gouvernance et modélisation de la donnée, IA** : un tableau de bord Streamlit qui répond à des questions business sur les données de la marketplace brésilienne Olist.
 
-**Application en ligne :** _lien Streamlit Cloud à ajouter après le déploiement_
+**Application en ligne :** https://issa9595-olist-streamlit-app-v1xp6t.streamlit.app
 
 ## Questions business et réponses
 
